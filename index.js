@@ -506,7 +506,7 @@ async function run() {
 
                 const blogs = await blogsCollection
                     .find(query)
-                    .sort({ createdAt: sortOrderValue, _id: sortOrderValue }) // stable sort
+                    .sort({ createdAt: sortOrderValue, _id: sortOrderValue })
                     .skip(parseInt(skip))
                     .limit(parseInt(limit))
                     .toArray();
